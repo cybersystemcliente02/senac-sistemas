@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <title>Biblioteca Digital</title>
+ <link rel="stylesheet" href="style.css">
+ <style>
+ .aviso { font-style: italic; } /* CSS interno */
+ </style>
+</head>
+<body>
+ <main class="painel">
+ <h1 id="titulo">Biblioteca Digital</h1>
+ <p class="aviso">Cadastre e consulte livros.</p>
+ <section class="lista">
+ <div class="cartao">Cadastro</div>
+ <div class="cartao">Catálogo</div>
+ <div class="cartao">Consulta</div>
+ </section>
+ <form id="formulario">
+ <label for="livro">Título do livro</label>
+ <input id="livro" required>
+ <label for="autor">Autor</label>
+ <input id="autor" required>
+ <button type="submit">Cadastrar</button>
+ </form>
+ <p id="mensagem" style="color: green;" role="status"></p>
+ <table>
+ <thead><tr><th>Título</th><th>Autor</th></tr></thead>
+ <tbody id="catalogo">
+ <tr><td>Dom Casmurro</td><td>Machado de Assis</td></tr>
+ </tbody>
+ </table>
+ </main>
+ <script src="app.js"></script>
+</body>
+</html>
